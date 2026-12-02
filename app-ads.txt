@@ -1,3 +1,4 @@
 OWNERDOMAIN=netanel84.github.io
 google.com, pub-3549782024684247, DIRECT, f08c47fec0942fa0
 ironsrc.com, 679865, DIRECT
+vungle.com, 6b103a9a824b51cafc155a67, DIRECT, c107d686becd2d77
